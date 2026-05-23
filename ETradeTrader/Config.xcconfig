@@ -1,0 +1,14 @@
+// E*Trade API credentials. Either fill these in here for a single-developer
+// build, or leave them blank and enter them at runtime via the Settings
+// screen (the Settings screen writes overrides to the iOS Keychain).
+//
+// To keep secrets out of git, copy this to Config.local.xcconfig and add
+//
+//   #include "Config.local.xcconfig"
+//
+// at the top of this file, then gitignore Config.local.xcconfig.
+
+ETRADE_CONSUMER_KEY_SANDBOX =
+ETRADE_CONSUMER_SECRET_SANDBOX =
+ETRADE_CONSUMER_KEY_PRODUCTION =
+ETRADE_CONSUMER_SECRET_PRODUCTION =
